@@ -452,9 +452,9 @@ export default function ChatInterFace() {
                                         key={view}
                                         type="button"
                                         onClick={() => setActiveView(view)}
-                                        className={`${sharedButtonStyles} flex min-h-40 flex-col items-start gap-4 border border-[#2A2F38] bg-[#14171C] p-5 text-left hover:bg-[#2A303A]`}
+                                        className={`${sharedButtonStyles} group flex min-h-40 flex-col items-start gap-4 border border-[#2A2F38] bg-[#14171C] p-5 text-left transition-colors hover:border-[#8FE3B0]/35 hover:bg-[#1B1F26]`}
                                     >
-                                        <span className="grid h-11 w-11 place-items-center rounded-xl bg-[#232933] text-[#8FE3B0]">
+                                        <span className="grid h-11 w-11 place-items-center rounded-xl bg-[#232933] text-[#8FE3B0] transition-colors group-hover:bg-[#8FE3B0]/10">
                                             {view === "chat" ? (
                                                 <Icon className="h-5.5 w-5.5">
                                                     <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
