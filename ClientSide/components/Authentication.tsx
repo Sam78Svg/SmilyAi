@@ -250,7 +250,7 @@ export default function Authentication() {
 
                     <button
                         type="submit"
-                        className="w-full rounded-xl bg-[#8FE3B0] px-4 py-3 text-sm font-semibold text-[#10231A] transition hover:bg-[#A7F0C3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
+                        className="w-full rounded-xl bg-[#8FE3B0] px-4 py-3 text-sm font-semibold text-[#10231A] transition duration-200 hover:-translate-y-0.5 hover:bg-[#A7F0C3] hover:shadow-lg hover:shadow-[#8FE3B0]/15 active:translate-y-0 active:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
                     >
                         {mode === "signup"
                             ? "Create account"
