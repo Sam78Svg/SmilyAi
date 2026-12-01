@@ -26,9 +26,9 @@ function NavigationLinks({ onNavigate }: { onNavigate?: () => void }) {
                         to={path}
                         onClick={onNavigate}
                         aria-current={isActive ? "page" : undefined}
-                        className={`rounded-lg px-2 py-2 font-medium underline-offset-4 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0] ${isActive
-                                ? "text-[#8FE3B0] underline"
-                                : "text-[#ECEDEF] hover:text-[#8FE3B0] hover:underline"
+                        className={`rounded-lg px-3 py-2 font-medium underline-offset-4 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0] ${isActive
+                                ? "bg-[#8FE3B0]/10 text-[#8FE3B0] underline"
+                                : "text-[#ECEDEF] hover:bg-white/[0.06] hover:text-[#8FE3B0] hover:underline"
                             }`}
                     >
                         {label}
