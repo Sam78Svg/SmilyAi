@@ -186,7 +186,7 @@ export default function About() {
                         {capabilities.map(({ number, title, description, icon }) => (
                             <article
                                 key={number}
-                                className="group rounded-2xl border border-white/10 bg-white/[0.035] p-6 transition duration-200 hover:-translate-y-1 hover:border-[#9AD6FF]/30 hover:bg-white/5.5"
+                                className="group rounded-2xl border border-white/10 bg-white/[0.035] p-6 shadow-lg shadow-black/10 transition duration-200 hover:-translate-y-1 hover:border-[#9AD6FF]/30 hover:bg-white/5.5 hover:shadow-xl hover:shadow-[#9AD6FF]/5"
                             >
                                 <div className="mb-8 flex items-center justify-between">
                                     <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#9AD6FF]/15 bg-[#9AD6FF]/8 text-[#9AD6FF] transition group-hover:border-[#9AD6FF]/30">
