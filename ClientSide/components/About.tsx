@@ -89,7 +89,7 @@ export default function About() {
                         <div className="mt-8 flex flex-wrap items-center gap-4">
                             <Link
                                 to="/chat"
-                                className="inline-flex items-center gap-2 rounded-xl bg-[#8FE3B0] px-5 py-3 text-sm font-semibold text-[#10231A] transition hover:bg-[#A7F0C3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
+                                className="inline-flex items-center gap-2 rounded-xl bg-[#8FE3B0] px-5 py-3 text-sm font-semibold text-[#10231A] transition duration-200 hover:-translate-y-0.5 hover:bg-[#A7F0C3] hover:shadow-lg hover:shadow-[#8FE3B0]/15 active:translate-y-0 active:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
                             >
                                 Explore the workspace
                                 <Icon className="h-4 w-4">
