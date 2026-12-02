@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom"
 
 const linkStyle =
-    "inline-flex w-fit rounded-md text-sm text-white/60 transition hover:text-[#A7F0C3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
+    "inline-flex min-h-10 w-fit -mx-2 items-center rounded-md px-2 text-sm text-white/60 transition-colors hover:text-[#A7F0C3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
 
 export default function FooterSection() {
     return (
