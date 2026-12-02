@@ -32,7 +32,12 @@ function NotFound() {
         <main className="flex min-h-screen flex-col items-center justify-center gap-4 text-center text-white">
             <h1 className="text-4xl font-bold">Page not found</h1>
             <p>The page you are looking for does not exist.</p>
-            <Link className="underline" to="/">Return home</Link>
+            <Link
+                className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#8FE3B0] px-5 py-3 text-sm font-semibold text-[#10231A] transition duration-200 hover:-translate-y-0.5 hover:bg-[#A7F0C3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
+                to="/"
+            >
+                Return home
+            </Link>
         </main>
     )
 }
