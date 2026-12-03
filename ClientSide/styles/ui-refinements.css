@@ -10,3 +10,7 @@ footer nav a:hover {
     text-decoration: underline;
     text-underline-offset: 0.25em;
 }
+
+main form input:not([type="checkbox"]):hover:not(:focus) {
+    border-color: rgba(143, 227, 176, 0.45);
+}
