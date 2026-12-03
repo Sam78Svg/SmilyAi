@@ -6,3 +6,8 @@
     outline: 2px solid #8FE3B0;
     outline-offset: 3px;
 }
+
+.glass-fold__content :where(button, input, select, textarea):disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
