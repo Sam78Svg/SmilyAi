@@ -1,3 +1,7 @@
 main h1 {
     text-wrap: balance;
 }
+
+.fixed[aria-label="Main navigation"] a[aria-current="page"] {
+    background-color: rgba(143, 227, 176, 0.08);
+}
