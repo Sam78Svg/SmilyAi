@@ -14,3 +14,11 @@ footer nav a:hover {
 main form input:not([type="checkbox"]):hover:not(:focus) {
     border-color: rgba(143, 227, 176, 0.45);
 }
+
+@media (max-width: 1023px) {
+    nav[aria-label="Main navigation"] > #mobile-navigation {
+        max-height: calc(100dvh - 4.5rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+}
