@@ -20,6 +20,11 @@ h3 {
     text-wrap: balance;
 }
 
+::selection {
+    background-color: #8FE3B0;
+    color: #10231A;
+}
+
 main {
     min-height: calc(100vh - 56px);
 }
