@@ -2,6 +2,7 @@
 
 html {
     scroll-behavior: smooth;
+    scrollbar-color: #687386 #0B1020;
 }
 
 @media (prefers-reduced-motion: reduce) {
