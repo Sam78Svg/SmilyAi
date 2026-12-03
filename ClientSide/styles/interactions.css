@@ -26,4 +26,12 @@
     .glass-fold__content button:not(:disabled):hover {
         filter: brightness(1.06);
     }
+
+    .glass-fold__content :where(
+        input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+        select,
+        textarea
+    ):not(:disabled):hover {
+        border-color: rgba(143, 227, 176, 0.55);
+    }
 }
