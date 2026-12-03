@@ -1,0 +1,3 @@
+.glass-fold__content button:not(:disabled) {
+    cursor: pointer;
+}
