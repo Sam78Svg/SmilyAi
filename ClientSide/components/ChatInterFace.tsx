@@ -344,7 +344,10 @@ export default function ChatInterFace() {
                                                         setSelectedModel(model);
                                                         setModelMenuOpen(false);
                                                     }}
-                                                    className={`${sharedButtonStyles} flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left hover:bg-[#2A303A]`}
+                                                    className={`${sharedButtonStyles} flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left ${selectedModel.name === model.name
+                                                        ? "bg-[#1B1F26] text-[#ECEDEF]"
+                                                        : "hover:bg-[#2A303A]"
+                                                        }`}
                                                 >
                                                     <span className="flex min-w-0 flex-col">
                                                         <span className="truncate font-semibold">{model.name}</span>
