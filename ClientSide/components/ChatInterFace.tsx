@@ -191,8 +191,8 @@ export default function ChatInterFace() {
                             key={id}
                             type="button"
                             onClick={() => setActiveView(id)}
-                            className={`${sharedButtonStyles} flex min-h-11 items-center gap-3 px-3 text-left ${activeView === id
-                                ? "bg-[#232933] font-semibold text-[#8FE3B0]"
+                            className={`${sharedButtonStyles} flex min-h-11 items-center gap-3 border border-transparent px-3 text-left ${activeView === id
+                                ? "border-[#8FE3B0]/20 bg-[#232933] font-semibold text-[#8FE3B0]"
                                 : "text-[#B4BAC5] hover:bg-[#1B1F26] hover:text-[#ECEDEF]"
                                 }`}
                         >
