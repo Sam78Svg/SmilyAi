@@ -244,22 +244,28 @@ export default function ChatInterFace() {
                         </button>
                     </div>
                     <div className="flex max-h-115 flex-col gap-0.5 overflow-y-auto">
-                        {history.map((item, index) => (
-                            <button
-                                key={`${item}-${index}`}
-                                type="button"
-                                onClick={() => {
-                                    setActiveHistory(item);
-                                    setActiveView("chat");
-                                }}
-                                className={`${sharedButtonStyles} truncate px-3 py-2 text-left text-sm ${activeHistory === item
-                                    ? "bg-[#1B1F26] text-[#ECEDEF]"
-                                    : "text-[#B4BAC5] hover:bg-[#1B1F26]"
-                                    }`}
-                            >
-                                {item}
-                            </button>
-                        ))}
+                        {history.length === 0 ? (
+                            <p className="px-3 py-2 text-xs leading-5 text-[#747B86]">
+                                Your recent chats will appear here.
+                            </p>
+                        ) : (
+                            history.map((item, index) => (
+                                <button
+                                    key={`${item}-${index}`}
+                                    type="button"
+                                    onClick={() => {
+                                        setActiveHistory(item);
+                                        setActiveView("chat");
+                                    }}
+                                    className={`${sharedButtonStyles} truncate px-3 py-2 text-left text-sm ${activeHistory === item
+                                        ? "bg-[#1B1F26] text-[#ECEDEF]"
+                                        : "text-[#B4BAC5] hover:bg-[#1B1F26]"
+                                        }`}
+                                >
+                                    {item}
+                                </button>
+                            ))
+                        )}
                     </div>
                 </section>
 
