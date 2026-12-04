@@ -681,7 +681,7 @@ export default function ChatInterFace() {
 
                         <form
                             onSubmit={sendMessage}
-                            className="flex w-full max-w-190 items-end gap-3 rounded-2xl border border-[#2A2F38] bg-[#14171C] p-2.5 pl-4"
+                            className="flex w-full max-w-190 items-end gap-3 rounded-2xl border border-[#2A2F38] bg-[#14171C] p-2.5 pl-4 transition-colors focus-within:border-[#8FE3B0]/45 focus-within:ring-2 focus-within:ring-[#8FE3B0]/10"
                         >
                             {activeView === "chat" && (
                                 <button
