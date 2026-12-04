@@ -668,7 +668,7 @@ export default function ChatInterFace() {
                                                     current.filter((item) => item.id !== id),
                                                 )
                                             }
-                                            className={`${sharedButtonStyles} grid h-8 w-8 shrink-0 place-items-center hover:bg-[#2A303A]`}
+                                            className={`${sharedButtonStyles} grid h-8 w-8 shrink-0 place-items-center text-[#FF9A92] hover:bg-[#FF9A92]/10`}
                                         >
                                             <Icon className="h-3.5 w-3.5">
                                                 <path d="M6 6l12 12M18 6L6 18" />
