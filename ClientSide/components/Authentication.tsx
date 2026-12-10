@@ -261,7 +261,7 @@ export default function Authentication() {
                 </form>
 
                 {notice && (
-                    <p role="status" className="mt-4 rounded-xl border border-amber-300/20 bg-amber-200/6 px-4 py-3 text-sm leading-5 text-amber-100/90">
+                    <p role="status" aria-live="polite" className="mt-4 rounded-xl border border-amber-300/20 bg-amber-200/6 px-4 py-3 text-sm leading-5 text-amber-100/90">
                         {notice}
                     </p>
                 )}
