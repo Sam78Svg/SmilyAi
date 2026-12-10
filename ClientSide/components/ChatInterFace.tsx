@@ -191,8 +191,8 @@ export default function ChatInterFace() {
                             key={id}
                             type="button"
                             onClick={() => setActiveView(id)}
-                            className={`${sharedButtonStyles} flex min-h-11 items-center gap-3 border border-transparent px-3 text-left ${activeView === id
-                                ? "border-[#8FE3B0]/20 bg-[#232933] font-semibold text-[#8FE3B0]"
+                            className={`${sharedButtonStyles} flex min-h-11 items-center gap-3 px-3 text-left ${activeView === id
+                                ? "bg-[#232933] font-semibold text-[#8FE3B0]"
                                 : "text-[#B4BAC5] hover:bg-[#1B1F26] hover:text-[#ECEDEF]"
                                 }`}
                         >
@@ -244,28 +244,22 @@ export default function ChatInterFace() {
                         </button>
                     </div>
                     <div className="flex max-h-115 flex-col gap-0.5 overflow-y-auto">
-                        {history.length === 0 ? (
-                            <p className="px-3 py-2 text-xs leading-5 text-[#747B86]">
-                                Your recent chats will appear here.
-                            </p>
-                        ) : (
-                            history.map((item, index) => (
-                                <button
-                                    key={`${item}-${index}`}
-                                    type="button"
-                                    onClick={() => {
-                                        setActiveHistory(item);
-                                        setActiveView("chat");
-                                    }}
-                                    className={`${sharedButtonStyles} truncate px-3 py-2 text-left text-sm ${activeHistory === item
-                                        ? "bg-[#1B1F26] text-[#ECEDEF]"
-                                        : "text-[#B4BAC5] hover:bg-[#1B1F26]"
-                                        }`}
-                                >
-                                    {item}
-                                </button>
-                            ))
-                        )}
+                        {history.map((item, index) => (
+                            <button
+                                key={`${item}-${index}`}
+                                type="button"
+                                onClick={() => {
+                                    setActiveHistory(item);
+                                    setActiveView("chat");
+                                }}
+                                className={`${sharedButtonStyles} truncate px-3 py-2 text-left text-sm ${activeHistory === item
+                                    ? "bg-[#1B1F26] text-[#ECEDEF]"
+                                    : "text-[#B4BAC5] hover:bg-[#1B1F26]"
+                                    }`}
+                            >
+                                {item}
+                            </button>
+                        ))}
                     </div>
                 </section>
 
@@ -344,10 +338,7 @@ export default function ChatInterFace() {
                                                         setSelectedModel(model);
                                                         setModelMenuOpen(false);
                                                     }}
-                                                    className={`${sharedButtonStyles} flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left ${selectedModel.name === model.name
-                                                        ? "bg-[#1B1F26] text-[#ECEDEF]"
-                                                        : "hover:bg-[#2A303A]"
-                                                        }`}
+                                                    className={`${sharedButtonStyles} flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left hover:bg-[#2A303A]`}
                                                 >
                                                     <span className="flex min-w-0 flex-col">
                                                         <span className="truncate font-semibold">{model.name}</span>
@@ -461,9 +452,9 @@ export default function ChatInterFace() {
                                         key={view}
                                         type="button"
                                         onClick={() => setActiveView(view)}
-                                        className={`${sharedButtonStyles} group flex min-h-40 flex-col items-start gap-4 border border-[#2A2F38] bg-[#14171C] p-5 text-left transition-colors hover:border-[#8FE3B0]/35 hover:bg-[#1B1F26]`}
+                                        className={`${sharedButtonStyles} flex min-h-40 flex-col items-start gap-4 border border-[#2A2F38] bg-[#14171C] p-5 text-left hover:bg-[#2A303A]`}
                                     >
-                                        <span className="grid h-11 w-11 place-items-center rounded-xl bg-[#232933] text-[#8FE3B0] transition-colors group-hover:bg-[#8FE3B0]/10">
+                                        <span className="grid h-11 w-11 place-items-center rounded-xl bg-[#232933] text-[#8FE3B0]">
                                             {view === "chat" ? (
                                                 <Icon className="h-5.5 w-5.5">
                                                     <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
@@ -668,7 +659,7 @@ export default function ChatInterFace() {
                                                     current.filter((item) => item.id !== id),
                                                 )
                                             }
-                                            className={`${sharedButtonStyles} grid h-8 w-8 shrink-0 place-items-center text-[#FF9A92] hover:bg-[#FF9A92]/10`}
+                                            className={`${sharedButtonStyles} grid h-8 w-8 shrink-0 place-items-center hover:bg-[#2A303A]`}
                                         >
                                             <Icon className="h-3.5 w-3.5">
                                                 <path d="M6 6l12 12M18 6L6 18" />
@@ -681,7 +672,7 @@ export default function ChatInterFace() {
 
                         <form
                             onSubmit={sendMessage}
-                            className="flex w-full max-w-190 items-end gap-3 rounded-2xl border border-[#2A2F38] bg-[#14171C] p-2.5 pl-4 transition-colors focus-within:border-[#8FE3B0]/45 focus-within:ring-2 focus-within:ring-[#8FE3B0]/10"
+                            className="flex w-full max-w-190 items-end gap-3 rounded-2xl border border-[#2A2F38] bg-[#14171C] p-2.5 pl-4"
                         >
                             {activeView === "chat" && (
                                 <button

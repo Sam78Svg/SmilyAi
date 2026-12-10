@@ -1,5 +1,4 @@
 import '../styles/animation.css'
-import '../styles/interactions.css'
 import type { CSSProperties, ReactNode } from "react";
 
 const defaults = {

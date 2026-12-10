@@ -10,8 +10,7 @@
     align-items: center;
     height: 100vh;
     overflow: hidden;
-    background-color: #06081e;
-    color: #8FE3B0;
+    background-color:#8e2222;
 }
 
 .loader span {
