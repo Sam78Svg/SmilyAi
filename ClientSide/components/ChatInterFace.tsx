@@ -713,13 +713,13 @@ export default function ChatInterFace() {
                                             ? "Describe an image..."
                                             : "Describe a video..."
                                 }
-                                className="min-w-0 flex-1 resize-none bg-transparent py-2 leading-6 outline-none placeholder:text-[#8A909C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
+                                className="min-h-12 min-w-0 flex-1 resize-none bg-transparent py-2 leading-6 outline-none placeholder:text-[#8A909C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8FE3B0]"
                             />
                             <button
                                 type="submit"
                                 aria-label={activeView === "chat" ? "Send message" : "Generate"}
                                 disabled={!draft.trim() && attachedFiles.length === 0}
-                                className={`${sharedButtonStyles} grid h-11 w-11 shrink-0 place-items-center bg-[#8FE3B0] text-[#0B1A12] hover:brightness-95 disabled:cursor-not-allowed disabled:bg-[#2A303A] disabled:text-[#747B86]`}
+                                className={`${sharedButtonStyles} grid h-11 w-11 shrink-0 place-items-center bg-[#8FE3B0] text-[#0B1A12] transition hover:brightness-95 active:scale-95 disabled:cursor-not-allowed disabled:bg-[#2A303A] disabled:text-[#747B86]`}
                             >
                                 <Icon>
                                     <path d="M12 19V5M5 12l7-7 7 7" />
