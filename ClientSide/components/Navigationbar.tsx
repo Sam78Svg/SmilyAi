@@ -91,7 +91,7 @@ export default function Navigationbar() {
                     </Link>
                 </div>
 
-                <div className="hidden items-center gap-3 text-sm lg:flex">
+                <div className="hidden items-center gap-4 text-sm lg:flex">
                     <NavigationLinks />
                 </div>
 
