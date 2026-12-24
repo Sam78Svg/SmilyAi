@@ -9,7 +9,7 @@ export default function Support() {
                     <h1 className="text-balance text-4xl font-semibold tracking-tight sm:text-5xl">
                         How can we help?
                     </h1>
-                    <p className="mt-4 text-base leading-7 text-white/65 sm:text-lg">
+                    <p className="mx-auto mt-4 max-w-lg text-base leading-7 text-white/65 sm:text-lg">
                         Find your way around SmilyAI with these quick links.
                     </p>
                 </div>
