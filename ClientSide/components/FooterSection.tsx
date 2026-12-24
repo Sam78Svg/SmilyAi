@@ -6,7 +6,7 @@ const linkStyle =
 export default function FooterSection() {
     return (
         <div className="relative z-10 border-t border-white/10 bg-[#070B16]/75 px-5 py-12 text-white backdrop-blur-xl sm:px-8 sm:py-14">
-            <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+            <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-8 gap-y-8 sm:grid-cols-3 sm:gap-y-10 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
                 <section className="col-span-2 sm:col-span-3 lg:col-span-1">
                     <Link
                         to="/"
